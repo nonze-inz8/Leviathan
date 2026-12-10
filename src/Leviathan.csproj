@@ -1,0 +1,63 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Leviathan</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="Akula941.akula.bin.gz" />
+    <None Remove="Akula941.ak_sfx.bin.gz" />
+    <None Remove="Akula941.font8x14.bin" />
+    <None Remove="Akula941.b_left.png" />
+    <None Remove="Akula941.b_right.png" />
+    <None Remove="Akula941.u_map.png" />
+    <None Remove="Akula941.u_sub.png" />
+    <None Remove="Akula941.w_AB48.png" />
+    <None Remove="Akula941.w_BR30.png" />
+    <None Remove="Akula941.w_GL9.png" />
+    <None Remove="Akula941.w_MK53.png" />
+    <None Remove="Akula941.w_MR80.png" />
+    <None Remove="Akula941.w_OC65.png" />
+    <None Remove="Akula941.w_PD39.png" />
+    <None Remove="Akula941.w_PR6.png" />
+    <None Remove="Akula941.w_SF22.png" />
+    <EmbeddedResource Include="Akula941.akula.bin.gz" LogicalName="Akula941.akula.bin.gz" />
+    <EmbeddedResource Include="Akula941.ak_sfx.bin.gz" LogicalName="Akula941.ak_sfx.bin.gz" />
+    <EmbeddedResource Include="Akula941.font8x14.bin" LogicalName="Akula941.font8x14.bin" />
+    <EmbeddedResource Include="Akula941.b_left.png" LogicalName="Akula941.b_left.png" />
+    <EmbeddedResource Include="Akula941.b_right.png" LogicalName="Akula941.b_right.png" />
+    <EmbeddedResource Include="Akula941.u_map.png" LogicalName="Akula941.u_map.png" />
+    <EmbeddedResource Include="Akula941.u_sub.png" LogicalName="Akula941.u_sub.png" />
+    <EmbeddedResource Include="Akula941.w_AB48.png" LogicalName="Akula941.w_AB48.png" />
+    <EmbeddedResource Include="Akula941.w_BR30.png" LogicalName="Akula941.w_BR30.png" />
+    <EmbeddedResource Include="Akula941.w_GL9.png" LogicalName="Akula941.w_GL9.png" />
+    <EmbeddedResource Include="Akula941.w_MK53.png" LogicalName="Akula941.w_MK53.png" />
+    <EmbeddedResource Include="Akula941.w_MR80.png" LogicalName="Akula941.w_MR80.png" />
+    <EmbeddedResource Include="Akula941.w_OC65.png" LogicalName="Akula941.w_OC65.png" />
+    <EmbeddedResource Include="Akula941.w_PD39.png" LogicalName="Akula941.w_PD39.png" />
+    <EmbeddedResource Include="Akula941.w_PR6.png" LogicalName="Akula941.w_PR6.png" />
+    <EmbeddedResource Include="Akula941.w_SF22.png" LogicalName="Akula941.w_SF22.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="UnityEngine.CoreModule" />
+    <Reference Include="UnityEngine.AudioModule" />
+    <Reference Include="UnityEngine.PhysicsModule" />
+    <Reference Include="Assembly-CSharp" />
+    <Reference Include="UnityEngine.ParticleSystemModule" />
+    <Reference Include="System.Core" />
+    <Reference Include="Mirage" />
+    <Reference Include="UnityEngine.IMGUIModule" />
+    <Reference Include="BepInEx" />
+    <Reference Include="0Harmony" />
+    <Reference Include="UnityEngine.TextRenderingModule" />
+    <Reference Include="UnityEngine.ImageConversionModule" />
+  </ItemGroup>
+</Project>
